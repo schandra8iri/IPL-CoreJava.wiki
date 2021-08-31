@@ -1,0 +1,1 @@
+Simple core java implementation
